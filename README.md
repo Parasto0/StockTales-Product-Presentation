@@ -8,6 +8,11 @@
 
 `iOS + Android` · `AI-powered` · `Beginner-friendly` · `Germany-first`
 
+### 🚀 Explore the StockTales
+
+🔗 [Launch the Prototype](https://stocktales-parastouseidler.figma.site/)
+
+
 </div>
 
 ---
