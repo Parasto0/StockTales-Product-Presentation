@@ -68,10 +68,11 @@ Built for **beginner and non-professional investors** — people who are financi
 | 🔐 **Secure onboarding** | Guided account setup that captures what StockTales needs to personalize your experience. |
 | 💼 **Portfolio overview** | Your holdings, value, and performance — clear at a glance. |
 | 🔎 **Discover & trade** | Evaluate stocks and ETFs, then buy or sell with transparent costs and order status. |
+| 📌 **Watchlist** | Search for stocks, follow the ones that matter to you, and revisit them any time — with your held amounts at a glance. |
 | 📖 **Today's Tale** | A daily, plain-language summary of what moved in your portfolio and the likely drivers behind it. |
 | 💬 **Ask StockTales** | A conversational assistant that answers questions about *your* holdings and financial concepts — grounded in your data and real sources. |
 | 📰 **News with sources** | Relevant market news, always linked to its source so you can verify it. |
-| 🎓 **Learning cards & glossary** | Bite-sized explanations of financial concepts, in the moment you need them. |
+| 🎓 **Learning cards & glossary** | An offline library of bite-sized financial concepts — definitions, examples, and deeper dives that adapt to your level, with your progress tracked as you go. |
 | 🔔 **Digest & notifications** | Personalized updates based on your preferences. |
 
 ---
@@ -110,7 +111,7 @@ Trust is the whole game in a financial product. StockTales is designed to earn i
 - **Explain, don't advise.** Clear line between education and recommendation — no personalized buy/sell signals, ever.
 - **Source transparency.** Every factual claim is linked: *Claim → Source → Timestamp*. Claims without evidence are removed before you see them.
 - **Honest uncertainty.** Instead of a fake "confidence %," you see an **evidence status** — *Strong*, *Limited*, or *Insufficient* — so you always know how solid an explanation is.
-- **Safe failure.** No price is ever invented. If data is unavailable, you see the last verified value and its timestamp.
+- **Safe failure.** No price is ever invented. If data is unavailable, you see the last verified value and its timestamp. If the AI's free limit for the day is reached, new AI answers pause with a clear notice — everything else keeps working on verified data.
 - **Privacy by design.** Data minimization, EU-hosted infrastructure, encrypted storage, and clear disclosure that you're interacting with AI.
 
 > While competitors race toward autonomous trading, StockTales differentiates on **explainability and trust**.
@@ -160,7 +161,7 @@ A modern, cloud-first stack chosen for speed, simplicity, and a single codebase 
 | **Backend** | Supabase (EU region) + Edge Functions |
 | **Database** | PostgreSQL with Row Level Security |
 | **Authentication** | Supabase Auth + multi-factor authentication |
-| **AI** | Anthropic Claude (production target) — prototype runs on a free-tier LLM (Google Gemini) with mock fallback |
+| **AI** | Anthropic Claude (production target) — prototype runs on a free-tier LLM (Google Gemini) with mock fallback, request timeouts, and graceful degradation when the free limit is reached |
 | **Market data** | Finnhub (prototype) → licensed provider (production) |
 | **State management** | Zustand (client) + TanStack Query (server) |
 | **Secure storage** | expo-secure-store + AsyncStorage |
@@ -175,7 +176,7 @@ A modern, cloud-first stack chosen for speed, simplicity, and a single codebase 
 
 | Phase | Focus |
 | :--- | :--- |
-| **Q1 — MVP** | Core brokerage, Today's Tale, Ask StockTales, news with sources, basic learning cards |
+| **Q1 — MVP** | Core brokerage, Today's Tale, Ask StockTales, news with sources, learning cards & glossary, user-managed watchlist with held amounts |
 | **Q2** | Risk engine + plain-language risk explanations, personalized learning paths, richer contextual insights |
 | **Q3+** | Weekly digest, premium analytics, guided first-time-investor journeys |
 
@@ -183,7 +184,7 @@ A modern, cloud-first stack chosen for speed, simplicity, and a single codebase 
 
 ## 📌 Status
 
-**Product concept & prototype in active development.** The core experience — secure onboarding, personalized profile, portfolio overview, Today's Tale, the Ask assistant with evidence-grounded answers, markets discovery & detail, buying & selling with transparent costs, order confirmation and account/order history, news with sources, and learning cards — is being built and validated in a cross-platform React Native + Expo codebase (iOS, Android, web). Regulatory, security, and operational sign-off is a required gate before any public launch.
+**Product concept & prototype in active development.** The core experience — secure onboarding, personalized profile, portfolio overview, Today's Tale, the Ask assistant with evidence-grounded answers, markets discovery & detail, buying & selling with transparent costs, a user-managed watchlist with held position amounts, order confirmation and account/order history, news with sources, and an offline learning library with glossary — is being built and validated in a cross-platform React Native + Expo codebase (iOS, Android, web). Regulatory, security, and operational sign-off is a required gate before any public launch.
 
 ---
 
